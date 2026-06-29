@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Samruddhi ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="music/bgmusic.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Birthday Song -->
+    <audio id="birthdaySong">
+        <source src="music/birthday.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- ================= WELCOME PAGE ================= -->
+
+    <section id="welcome" class="page">
+
+        <h1>🌸 A Little Surprise 🌸</h1>
+
+        <h2>For</h2>
+
+        <h3>Samruddhi ❤️</h3>
+
+        <p>
+            Someone who became more than a real sister.
+            <br><br>
+            Today is all about celebrating you.
+        </p>
+
+        <button id="startBtn">
+            Open My Surprise 🎁
+        </button>
+
+    </section>
+
+    <!-- ================= COUNTDOWN PAGE ================= -->
+
+    <section id="countdown" class="page hidden">
+
+        <h1>⏳ Countdown</h1>
+
+        <p>Your special day is almost here...</p>
+
+        <div id="timer">
+
+            <div class="box">
+                <h2 id="days">00</h2>
+                <span>Days</span>
+            </div>
+
+            <div class="box">
+                <h2 id="hours">00</h2>
+                <span>Hours</span>
+            </div>
+
+            <div class="box">
+                <h2 id="minutes">00</h2>
+                <span>Minutes</span>
+            </div>
+
+            <div class="box">
+                <h2 id="seconds">00</h2>
+                <span>Seconds</span>
+            </div>
+
+        </div>
+
+        <button id="nextCake" style="display:none;">
+            Continue 🎂
+        </button>
+
+    </section>
+
+    <!-- ================= CAKE PAGE ================= -->
+
+    <section id="cake" class="page hidden">
+
+        <h1>🎂 Happy Birthday 🎂</h1>
+
+        <h2>Samruddhi ❤️</h2>
+
+        <div class="cake">
+
+            <div class="candles">
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+            </div>
+
+            <div class="cake-top"></div>
+            <div class="cake-middle"></div>
+            <div class="cake-bottom"></div>
+
+        </div>
+
+        <button id="cakeBtn">
+            Blow the Candles 🕯️
+        </button>
+
+    </section>
+
+    <!-- ================= LETTER PAGE ================= -->
+
+    <section id="letter" class="page hidden">
+
+        <h1>💌 A Letter For You</h1>
+
+        <div class="letterBox">
+
+            <p>
+
+                Dear Samruddhi,
+
+                <br><br>
+
+                Happy Birthday ❤️
+
+                <br><br>
+
+                You may not be my real sister by blood,
+                but you are more than a real sister to me.
+
+                <br><br>
+
+                Thank you for always being kind,
+                caring,
+                supportive,
+                and making life brighter.
+
+                <br><br>
+
+                I wish you endless happiness,
+                success,
+                good health,
+                and every dream you wish for.
+
+                <br><br>
+
+                Keep smiling forever.
+
+                <br><br>
+
+                Happy Birthday once again!
+
+                <br><br>
+
+                ❤️ With lots of love,
+
+                <br>
+
+                Naitik ❤️
+
+            </p>
+
+        </div>
+
+        <button id="giftBtn">
+            Final Surprise 🎁
+        </button>
+
+    </section>
+
+    <!-- ================= GIFT PAGE ================= -->
+
+    <section id="gift" class="page hidden">
+
+        <div class="giftScene">
+
+            <div class="giftBox" id="giftBox">
+                <div class="boxBase"></div>
+                <div class="boxLid"></div>
+                <div class="giftEmoji">🎁</div>
+            </div>
+
+            <h1>Happy Birthday Samruddhi ❤️</h1>
+
+            <p>
+                Some bonds are stronger than blood.
+
+                <br><br>
+                Thank you for being such an amazing sister.
+
+                <br><br>
+                May every year bring you more happiness,
+                success,
+                laughter,
+                and love.
+
+                <br><br>
+                Stay blessed.
+
+                <br><br>
+                ❤️❤️❤️
+            </p>
+
+            <button id="openGiftBtn">
+                Open Gift 🎉
+            </button>
+
+            <div class="confetti"></div>
+            <div class="confetti"></div>
+            <div class="confetti"></div>
+            <div class="confetti"></div>
+            <div class="confetti"></div>
+
+        </div>
+
+        <div class="finalMessage hidden" id="finalMessage">
+            <h1>Surprise!</h1>
+            <p>
+                Wishing you the brightest birthday ever, filled with love,
+                laughter, and unforgettable memories.
+            </p>
+            <div class="heartBurst">💖</div>
+            <div class="heartBurst">💖</div>
+            <div class="heartBurst">💖</div>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
